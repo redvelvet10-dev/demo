@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(45deg, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+    color: white;
+}
+
+#displayImage {
+    max-width: 200px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+#typing-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    white-space: pre-wrap;
+}
